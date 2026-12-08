@@ -26,7 +26,7 @@
   "homepage": "https://github.com/IonicaBizau/pkg.json#readme",
   "dependencies": {
     "git-package-json": "^1.4.0",
-    "git-source": "^1.1.0",
+    "git-source": "^2.0.0",
     "package-json": "^2.3.1"
   },
   "files": [
