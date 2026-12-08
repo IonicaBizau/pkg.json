@@ -67,7 +67,8 @@ packageJson("git@github.com:IonicaBizau/git-stats.git", "2.7.0", function (err, 
 
 ## :memo: Documentation
 
-### `packageJson(input, version, callback)`
+### `packageJson(input, version, callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Fetches the `package.json` file contents from `npm` or a git repository.
 
 #### Params

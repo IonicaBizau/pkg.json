@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `packageJson(input, version, callback)`
+### `packageJson(input, version, callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Fetches the `package.json` file contents from `npm` or a git repository.
 
 #### Params
